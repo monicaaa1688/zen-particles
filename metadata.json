@@ -1,0 +1,7 @@
+{
+  "name": "Zen Particles",
+  "description": "Interactive 3D particle system controlled by hand gestures. Use your camera to manipulate shapes like Hearts, Flowers, and Planets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
